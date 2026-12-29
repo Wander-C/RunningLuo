@@ -1,0 +1,1 @@
+const f=require('fs');let s=f.readFileSync('source.html','utf8').replace(/(?:luocha|monster[12]|roar)\.png/g,n=>'data:image/png;base64,'+f.readFileSync(n).toString('base64'));new Function(s.split('<script>')[1].split('</script>')[0]);f.writeFileSync('index.html',s)
